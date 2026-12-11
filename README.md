@@ -16,6 +16,22 @@ Phoenix, la première version publique de cette nouvelle génération, est en pr
 
 Ce dépôt accueille les futures distributions officielles, notes de version et échanges avec la communauté. Le code source du serveur reste privé.
 
+<!-- progress:fr:start -->
+### Avancement
+
+| Phase | État | Échéance prévisionnelle |
+| --- | --- | --- |
+| Analyse fonctionnelle | En cours | mi-décembre 2026 |
+| Cahier des charges | Terminé | fin décembre 2026 |
+| Architecture technique | Terminé | mi-janvier 2027 |
+| Maquettes interactives | En cours | fin janvier 2027 |
+| Développement | À venir | février à avril 2027 |
+| Tests et validation finale | À venir | mai à juin 2027 |
+| Première version publique | À venir | été 2027 |
+
+*Dernière mise à jour: 2026-12-10*
+<!-- progress:fr:end -->
+
 [Site officiel et avancement](https://mediatheca.com/) · [Extensions](https://github.com/Mediatheca/extensions)
 
 ## English
@@ -30,6 +46,22 @@ Phoenix, the first public release of this new generation, is in preparation. No 
 
 This repository is intended for official distributions, release notes and community discussions. The server source code remains private.
 
+<!-- progress:en:start -->
+### Progress
+
+| Phase | Status | Estimated date |
+| --- | --- | --- |
+| Functional analysis | In progress | Mid-December 2026 |
+| Requirements | Completed | Late December 2026 |
+| Technical architecture | Completed | Mid-January 2027 |
+| Interactive mockups | In progress | Late January 2027 |
+| Development | Upcoming | February to April 2027 |
+| Testing and final validation | Upcoming | May to June 2027 |
+| First public release | Upcoming | Summer 2027 |
+
+*Last updated: 2026-12-10*
+<!-- progress:en:end -->
+
 [Official website and progress](https://mediatheca.com/en/) · [Extensions](https://github.com/Mediatheca/extensions)
 
 ## Español
@@ -43,6 +75,22 @@ Nacido de más de veinte años de experiencia con bibliotecas multimedia digital
 Phoenix, la primera versión pública de esta nueva generación, está en preparación. Aún no se han anunciado descargas públicas.
 
 Este repositorio está destinado a las distribuciones oficiales, notas de versión e intercambios con la comunidad. El código fuente del servidor permanece privado.
+
+<!-- progress:es:start -->
+### Avance
+
+| Fase | Estado | Fecha estimada |
+| --- | --- | --- |
+| Análisis funcional | En curso | Mediados de diciembre de 2026 |
+| Requisitos | Completado | Finales de diciembre de 2026 |
+| Arquitectura técnica | Completado | Mediados de enero de 2027 |
+| Maquetas interactivas | En curso | Finales de enero de 2027 |
+| Desarrollo | Pendiente | Febrero a abril de 2027 |
+| Pruebas y validación final | Pendiente | Mayo a junio de 2027 |
+| Primera versión pública | Pendiente | Verano de 2027 |
+
+*Última actualización: 2026-12-10*
+<!-- progress:es:end -->
 
 [Sitio oficial y avances](https://mediatheca.com/es/) · [Extensiones](https://github.com/Mediatheca/extensions)
 
