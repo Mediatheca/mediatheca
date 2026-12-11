@@ -32,7 +32,7 @@ Ce dépôt accueille les futures distributions officielles, notes de version et 
 *Dernière mise à jour: 2026-12-10*
 <!-- progress:fr:end -->
 
-[Site officiel et avancement](https://mediatheca.com/) · [Extensions](https://github.com/Mediatheca/extensions)
+[Site officiel et avancement](https://mediatheca.com/) · [Extensions](https://github.com/Mediatheca/extensions) · [Soutenir Mediatheca](https://buy.stripe.com/3cI4gA5zs2xr0zbcHl4F200)
 
 ## English
 
@@ -62,7 +62,7 @@ This repository is intended for official distributions, release notes and commun
 *Last updated: 2026-12-10*
 <!-- progress:en:end -->
 
-[Official website and progress](https://mediatheca.com/en/) · [Extensions](https://github.com/Mediatheca/extensions)
+[Official website and progress](https://mediatheca.com/en/) · [Extensions](https://github.com/Mediatheca/extensions) · [Support Mediatheca](https://buy.stripe.com/3cI4gA5zs2xr0zbcHl4F200)
 
 ## Español
 
@@ -92,7 +92,7 @@ Este repositorio está destinado a las distribuciones oficiales, notas de versi�
 *Última actualización: 2026-12-10*
 <!-- progress:es:end -->
 
-[Sitio oficial y avances](https://mediatheca.com/es/) · [Extensiones](https://github.com/Mediatheca/extensions)
+[Sitio oficial y avances](https://mediatheca.com/es/) · [Extensiones](https://github.com/Mediatheca/extensions) · [Apoyar a Mediatheca](https://buy.stripe.com/3cI4gA5zs2xr0zbcHl4F200)
 
 ---
 
