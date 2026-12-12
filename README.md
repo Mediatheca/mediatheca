@@ -16,6 +16,24 @@ Phoenix, la première version publique de cette nouvelle génération, est en pr
 
 Ce dépôt accueille les futures distributions officielles, notes de version et échanges avec la communauté. Le code source du serveur reste privé.
 
+### Bien plus qu'un serveur multimédia
+
+**Regardez, écoutez, lisez et conservez votre histoire dans un environnement unique.**
+
+| Fonctionnalités prévues | Notre ambition |
+| --- | --- |
+| Historiques et statistiques | Temps réel de lecture et d'écoute, analyses par artiste, album, film, série, genre, chaîne ou période. Historique conservé même après suppression d'un média. Nouveaux indicateurs exploitant les données anciennes, exports CSV/JSON et API documentée. |
+| Migration progressive | Installation parallèle sans duplication obligatoire des médias. Import des historiques, favoris, listes et reprises selon les sources compatibles, puis synchronisation incrémentale sans modifier le serveur source. Emby et Navidrome sont prioritaires. |
+| Lecteurs natifs | Vidéo, musique avec égaliseur, livres audio, EPUB, PDF et bandes dessinées. Écoutez votre musique ou votre radio pendant votre lecture, dans la même session. |
+| Télévision et radio | IPTV, Xtream Codes, guide des programmes, enregistrements et radios intégrés. |
+| Intelligence artificielle | Recherche naturelle écrite ou vocale, œuvres similaires, listes musicales et exploration de votre historique, exclusivement à votre demande. Fournisseur librement choisi ou solution locale compatible. |
+| Extensions | Catalogue officiel et communautaire, connecteurs indépendants envisagés pour Last.fm, ListenBrainz, Trakt, Simkl et autres services. Aucun compte externe obligatoire. |
+| Rétrogaming (ultérieur) | Bibliothèque de jeux, émulation intégrée, manettes, sauvegardes et reprises de partie. La jouabilité avant tout. |
+
+**Vos médias. Vos données. Vos choix.** Aucun service externe imposé, aucune recommandation forcée, aucun soutien financier obligatoire pour accéder aux fonctionnalités.
+
+Ces objectifs sont en cours de préparation et restent soumis au développement et à la validation. Le rétrogaming est prévu après la première version publique.
+
 <!-- progress:fr:start -->
 ### Avancement
 
@@ -46,6 +64,24 @@ Phoenix, the first public release of this new generation, is in preparation. No 
 
 This repository is intended for official distributions, release notes and community discussions. The server source code remains private.
 
+### Much more than a media server
+
+**Watch, listen, read and preserve your history in one environment.**
+
+| Planned features | Our ambition |
+| --- | --- |
+| History and statistics | Actual playback and listening time, analysis by artist, album, movie, show, genre, channel or period. History preserved even after media removal. New indicators using past data, CSV/JSON exports and a documented API. |
+| Progressive migration | Side-by-side installation without mandatory media duplication. Import history, favorites, playlists and resume positions from compatible sources, then synchronize incrementally without modifying the source server. Emby and Navidrome are priorities. |
+| Native players | Video, music with equalizer, audiobooks, EPUB, PDF and comics. Listen to music or radio while reading in the same session. |
+| Television and radio | Integrated IPTV, Xtream Codes, program guide, recordings and radio. |
+| Artificial intelligence | Natural text or voice search, similar works, playlists and history exploration, exclusively on request. Choose your provider or a compatible local solution. |
+| Extensions | Official and community catalog, independent connectors considered for Last.fm, ListenBrainz, Trakt, Simkl and other services. No mandatory external account. |
+| Retro gaming (future) | Game library, integrated emulation, controllers, save states and game resume. Playability comes first. |
+
+**Your media. Your data. Your choices.** No mandatory external service, imposed recommendations or financial support required to access features.
+
+These goals are in preparation and subject to development and validation. Retro gaming is planned after the first public release.
+
 <!-- progress:en:start -->
 ### Progress
 
@@ -75,6 +111,24 @@ Nacido de más de veinte años de experiencia con bibliotecas multimedia digital
 Phoenix, la primera versión pública de esta nueva generación, está en preparación. Aún no se han anunciado descargas públicas.
 
 Este repositorio está destinado a las distribuciones oficiales, notas de versión e intercambios con la comunidad. El código fuente del servidor permanece privado.
+
+### Mucho más que un servidor multimedia
+
+**Mira, escucha, lee y conserva tu historia en un solo entorno.**
+
+| Funciones previstas | Nuestra ambición |
+| --- | --- |
+| Historiales y estadísticas | Tiempo efectivo de reproducción y escucha, análisis por artista, álbum, película, serie, género, canal o período. Historial conservado incluso al eliminar contenidos. Nuevos indicadores a partir de datos anteriores, exportaciones CSV/JSON y API documentada. |
+| Migración progresiva | Instalación paralela sin duplicación obligatoria de archivos. Importación de historiales, favoritos, listas y posiciones de reanudación desde fuentes compatibles, seguida de sincronización incremental sin modificar el servidor de origen. Emby y Navidrome son prioritarios. |
+| Lectores nativos | Video, música con ecualizador, audiolibros, EPUB, PDF y cómics. Escucha música o radio mientras lees en la misma sesión. |
+| Televisión y radio | IPTV, Xtream Codes, guía de programación, grabaciones y radio integrados. |
+| Inteligencia artificial | Búsqueda natural por texto o voz, obras similares, listas musicales y exploración del historial, exclusivamente cuando lo solicites. Elige tu proveedor o una solución local compatible. |
+| Extensiones | Catálogo oficial y comunitario, conectores independientes contemplados para Last.fm, ListenBrainz, Trakt, Simkl y otros servicios. Sin cuentas externas obligatorias. |
+| Videojuegos retro (futuro) | Biblioteca de juegos, emulación integrada, controles, partidas guardadas y reanudación. La jugabilidad es prioritaria. |
+
+**Tus contenidos. Tus datos. Tus decisiones.** Sin servicios externos obligatorios, recomendaciones impuestas ni aportes económicos necesarios para acceder a las funciones.
+
+Estos objetivos están en preparación y sujetos a desarrollo y validación. Los videojuegos retro están previstos después de la primera versión pública.
 
 <!-- progress:es:start -->
 ### Avance
