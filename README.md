@@ -10,7 +10,7 @@
 
 Mediatheca est un serveur multimédia auto-hébergé en développement : films, séries, musique, livres, livres audio, télévision et radios, sous votre contrôle.
 
-Né de plus de vingt ans d'expérience avec les médiathèques numériques, le projet vise à préserver vos fichiers, vos bibliothèques et vos historiques. Il prévoit également un catalogue d'extensions communautaires et une intelligence artificielle facultative, exclusivement à votre demande.
+Né de plus de vingt ans d'expérience avec les médiathèques numériques, le projet vise à préserver vos fichiers, vos bibliothèques et vos historiques. Il prévoit également un catalogue d'extensions communautaires.
 
 Phoenix, la première version publique de cette nouvelle génération, est en préparation. Aucun téléchargement public n'est encore annoncé.
 
@@ -26,7 +26,6 @@ Ce dépôt accueille les futures distributions officielles, notes de version et 
 | Migration progressive | Installation parallèle sans duplication obligatoire des médias. Import des historiques, favoris, listes et reprises selon les sources compatibles, puis synchronisation incrémentale sans modifier le serveur source. Emby et Navidrome sont prioritaires. |
 | Lecteurs natifs | Vidéo, musique avec égaliseur, livres audio, EPUB, PDF et bandes dessinées. Écoutez votre musique ou votre radio pendant votre lecture, dans la même session. |
 | Télévision et radio | IPTV, Xtream Codes, guide des programmes, enregistrements et radios intégrés. |
-| Intelligence artificielle | Recherche naturelle écrite ou vocale, œuvres similaires, listes musicales et exploration de votre historique, exclusivement à votre demande. Fournisseur librement choisi ou solution locale compatible. |
 | Extensions | Catalogue officiel et communautaire, connecteurs indépendants envisagés pour Last.fm, ListenBrainz, Trakt, Simkl et autres services. Aucun compte externe obligatoire. |
 | Rétrogaming (ultérieur) | Bibliothèque de jeux, émulation intégrée, manettes, sauvegardes et reprises de partie. La jouabilité avant tout. |
 
@@ -58,7 +57,7 @@ Ces objectifs sont en cours de préparation et restent soumis au développement 
 
 Mediatheca is a self-hosted media server under development for movies, TV shows, music, books, audiobooks, live TV and radio, under your control.
 
-Born from more than twenty years of experience with digital media libraries, the project aims to preserve your files, libraries and history. Planned features include a community extension catalog and optional AI assistance, exclusively on request.
+Born from more than twenty years of experience with digital media libraries, the project aims to preserve your files, libraries and history. Planned features include a community extension catalog.
 
 Phoenix, the first public release of this new generation, is in preparation. No public downloads have been announced yet.
 
@@ -74,7 +73,6 @@ This repository is intended for official distributions, release notes and commun
 | Progressive migration | Side-by-side installation without mandatory media duplication. Import history, favorites, playlists and resume positions from compatible sources, then synchronize incrementally without modifying the source server. Emby and Navidrome are priorities. |
 | Native players | Video, music with equalizer, audiobooks, EPUB, PDF and comics. Listen to music or radio while reading in the same session. |
 | Television and radio | Integrated IPTV, Xtream Codes, program guide, recordings and radio. |
-| Artificial intelligence | Natural text or voice search, similar works, playlists and history exploration, exclusively on request. Choose your provider or a compatible local solution. |
 | Extensions | Official and community catalog, independent connectors considered for Last.fm, ListenBrainz, Trakt, Simkl and other services. No mandatory external account. |
 | Retro gaming (future) | Game library, integrated emulation, controllers, save states and game resume. Playability comes first. |
 
@@ -106,7 +104,7 @@ These goals are in preparation and subject to development and validation. Retro 
 
 Mediatheca es un servidor multimedia autohospedado en desarrollo para películas, series, música, libros, audiolibros, televisión y radio, bajo tu control.
 
-Nacido de más de veinte años de experiencia con bibliotecas multimedia digitales, el proyecto busca preservar tus archivos, bibliotecas e historiales. También contempla un catálogo de extensiones comunitarias y asistencia opcional mediante inteligencia artificial, exclusivamente cuando la solicites.
+Nacido de más de veinte años de experiencia con bibliotecas multimedia digitales, el proyecto busca preservar tus archivos, bibliotecas e historiales. También contempla un catálogo de extensiones comunitarias.
 
 Phoenix, la primera versión pública de esta nueva generación, está en preparación. Aún no se han anunciado descargas públicas.
 
@@ -122,7 +120,6 @@ Este repositorio está destinado a las distribuciones oficiales, notas de versi�
 | Migración progresiva | Instalación paralela sin duplicación obligatoria de archivos. Importación de historiales, favoritos, listas y posiciones de reanudación desde fuentes compatibles, seguida de sincronización incremental sin modificar el servidor de origen. Emby y Navidrome son prioritarios. |
 | Lectores nativos | Video, música con ecualizador, audiolibros, EPUB, PDF y cómics. Escucha música o radio mientras lees en la misma sesión. |
 | Televisión y radio | IPTV, Xtream Codes, guía de programación, grabaciones y radio integrados. |
-| Inteligencia artificial | Búsqueda natural por texto o voz, obras similares, listas musicales y exploración del historial, exclusivamente cuando lo solicites. Elige tu proveedor o una solución local compatible. |
 | Extensiones | Catálogo oficial y comunitario, conectores independientes contemplados para Last.fm, ListenBrainz, Trakt, Simkl y otros servicios. Sin cuentas externas obligatorias. |
 | Videojuegos retro (futuro) | Biblioteca de juegos, emulación integrada, controles, partidas guardadas y reanudación. La jugabilidad es prioritaria. |
 
