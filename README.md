@@ -27,6 +27,7 @@ Ce dépôt accueille les futures distributions officielles, notes de version et 
 | Lecteurs natifs | Vidéo, musique avec égaliseur, livres audio, EPUB, PDF et bandes dessinées. Écoutez votre musique ou votre radio pendant votre lecture, dans la même session. |
 | Télévision et radio | IPTV, Xtream Codes, guide des programmes, enregistrements et radios intégrés. |
 | Extensions | Catalogue officiel et communautaire, connecteurs indépendants envisagés pour Last.fm, ListenBrainz, Trakt, Simkl et autres services. Aucun compte externe obligatoire. |
+| Interfaces interchangeables | Séparation du moteur et de l’interface dès la conception. API ouvertes et documentées pour permettre aux développeurs de créer des clients alternatifs complets, sans perdre les bibliothèques, favoris ou historiques. Un wiki public accompagnera les utilisateurs et développeurs. |
 | Rétrogaming (ultérieur) | Bibliothèque de jeux, émulation intégrée, manettes, sauvegardes et reprises de partie. La jouabilité avant tout. |
 
 **Vos médias. Vos données. Vos choix.** Aucun service externe imposé, aucune recommandation forcée, aucun soutien financier obligatoire pour accéder aux fonctionnalités.
@@ -74,6 +75,7 @@ This repository is intended for official distributions, release notes and commun
 | Native players | Video, music with equalizer, audiobooks, EPUB, PDF and comics. Listen to music or radio while reading in the same session. |
 | Television and radio | Integrated IPTV, Xtream Codes, program guide, recordings and radio. |
 | Extensions | Official and community catalog, independent connectors considered for Last.fm, ListenBrainz, Trakt, Simkl and other services. No mandatory external account. |
+| Interchangeable interfaces | Engine and user interface separated by design. Open, documented APIs will enable developers to create complete alternative clients while preserving libraries, favorites and history. A public wiki will guide users and developers. |
 | Retro gaming (future) | Game library, integrated emulation, controllers, save states and game resume. Playability comes first. |
 
 **Your media. Your data. Your choices.** No mandatory external service, imposed recommendations or financial support required to access features.
@@ -121,6 +123,7 @@ Este repositorio está destinado a las distribuciones oficiales, notas de versi�
 | Lectores nativos | Video, música con ecualizador, audiolibros, EPUB, PDF y cómics. Escucha música o radio mientras lees en la misma sesión. |
 | Televisión y radio | IPTV, Xtream Codes, guía de programación, grabaciones y radio integrados. |
 | Extensiones | Catálogo oficial y comunitario, conectores independientes contemplados para Last.fm, ListenBrainz, Trakt, Simkl y otros servicios. Sin cuentas externas obligatorias. |
+| Interfaces intercambiables | Separación del motor y la interfaz desde el diseño. API abiertas y documentadas para crear clientes alternativos completos sin perder bibliotecas, favoritos ni historiales. Una wiki pública acompañará a usuarios y desarrolladores. |
 | Videojuegos retro (futuro) | Biblioteca de juegos, emulación integrada, controles, partidas guardadas y reanudación. La jugabilidad es prioritaria. |
 
 **Tus contenidos. Tus datos. Tus decisiones.** Sin servicios externos obligatorios, recomendaciones impuestas ni aportes económicos necesarios para acceder a las funciones.
