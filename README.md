@@ -39,7 +39,7 @@ Ces objectifs sont en cours de préparation et restent soumis au développement 
 
 | Phase | État | Échéance prévisionnelle |
 | --- | --- | --- |
-| Analyse fonctionnelle | En cours | mi-décembre 2026 |
+| Analyse fonctionnelle | Terminé | mi-décembre 2026 |
 | Cahier des charges | Terminé | fin décembre 2026 |
 | Architecture technique | Terminé | mi-janvier 2027 |
 | Maquettes interactives | En cours | fin janvier 2027 |
@@ -47,7 +47,7 @@ Ces objectifs sont en cours de préparation et restent soumis au développement 
 | Tests et validation finale | À venir | mai à juin 2027 |
 | Première version publique | À venir | été 2027 |
 
-*Dernière mise à jour: 2026-12-10*
+*Dernière mise à jour: 2026-12-17*
 <!-- progress:fr:end -->
 
 [Site officiel et avancement](https://mediatheca.com/) · [Extensions](https://github.com/Mediatheca/extensions) · [Soutenir Mediatheca](https://buy.stripe.com/3cI4gA5zs2xr0zbcHl4F200)
@@ -87,7 +87,7 @@ These goals are in preparation and subject to development and validation. Retro 
 
 | Phase | Status | Estimated date |
 | --- | --- | --- |
-| Functional analysis | In progress | Mid-December 2026 |
+| Functional analysis | Completed | Mid-December 2026 |
 | Requirements | Completed | Late December 2026 |
 | Technical architecture | Completed | Mid-January 2027 |
 | Interactive mockups | In progress | Late January 2027 |
@@ -95,7 +95,7 @@ These goals are in preparation and subject to development and validation. Retro 
 | Testing and final validation | Upcoming | May to June 2027 |
 | First public release | Upcoming | Summer 2027 |
 
-*Last updated: 2026-12-10*
+*Last updated: 2026-12-17*
 <!-- progress:en:end -->
 
 [Official website and progress](https://mediatheca.com/en/) · [Extensions](https://github.com/Mediatheca/extensions) · [Support Mediatheca](https://buy.stripe.com/3cI4gA5zs2xr0zbcHl4F200)
@@ -135,7 +135,7 @@ Estos objetivos están en preparación y sujetos a desarrollo y validación. Los
 
 | Fase | Estado | Fecha estimada |
 | --- | --- | --- |
-| Análisis funcional | En curso | Mediados de diciembre de 2026 |
+| Análisis funcional | Completado | Mediados de diciembre de 2026 |
 | Requisitos | Completado | Finales de diciembre de 2026 |
 | Arquitectura técnica | Completado | Mediados de enero de 2027 |
 | Maquetas interactivas | En curso | Finales de enero de 2027 |
@@ -143,7 +143,7 @@ Estos objetivos están en preparación y sujetos a desarrollo y validación. Los
 | Pruebas y validación final | Pendiente | Mayo a junio de 2027 |
 | Primera versión pública | Pendiente | Verano de 2027 |
 
-*Última actualización: 2026-12-10*
+*Última actualización: 2026-12-17*
 <!-- progress:es:end -->
 
 [Sitio oficial y avances](https://mediatheca.com/es/) · [Extensiones](https://github.com/Mediatheca/extensions) · [Apoyar a Mediatheca](https://buy.stripe.com/3cI4gA5zs2xr0zbcHl4F200)
