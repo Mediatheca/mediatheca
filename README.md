@@ -22,7 +22,8 @@ Ce dépôt accueille les futures distributions officielles, notes de version et 
 
 | Fonctionnalités prévues | Notre ambition |
 | --- | --- |
-| Historiques et statistiques | Temps réel de lecture et d'écoute, analyses par artiste, album, film, série, genre, chaîne ou période. Historique conservé même après suppression d'un média. Nouveaux indicateurs exploitant les données anciennes, exports CSV/JSON et API documentée. |
+| Catalogue encyclopédique | Films, séries et personnalités, même hors de votre médiathèque. Fiches détaillées, biographies, filmographies filtrables par fonction et personnages interprétés. Disponibilité des œuvres et demandes d’ajout selon les permissions. |
+| Historiques et statistiques | Temps réel de lecture et d'écoute, analyses par artiste, album, film, série, genre, chaîne ou période. Historique conservé même après suppression d'un média. Nouveaux indicateurs exploitant les données anciennes, exports CSV/JSON et API documentée. Tableau de bord interactif personnalisable : critères combinables, comparaison des durées et nombres de lectures, granularité temporelle, courbes, barres, diagrammes circulaires ou tableaux, préférences individuelles mémorisées et historique détaillé. |
 | Migration progressive | Installation parallèle sans duplication obligatoire des médias. Import des historiques, favoris, listes et reprises selon les sources compatibles, puis synchronisation incrémentale sans modifier le serveur source. Emby et Navidrome sont prioritaires. |
 | Lecteurs natifs | Vidéo, musique avec égaliseur et livres audio. Écoutez votre musique ou votre radio pendant votre lecture. |
 | Véritable liseuse intégrée | EPUB, PDF, CBZ et CBR ; livres, magazines, BD et mangas. Typographie personnalisable, modes clair, sombre et sépia, lecture paginée ou continue, doubles pages, zoom, marque-pages, annotations, dictionnaires, recherche interne et synchronisation de la progression. Statistiques de temps de lecture et de sessions. |
@@ -71,7 +72,8 @@ This repository is intended for official distributions, release notes and commun
 
 | Planned features | Our ambition |
 | --- | --- |
-| History and statistics | Actual playback and listening time, analysis by artist, album, movie, show, genre, channel or period. History preserved even after media removal. New indicators using past data, CSV/JSON exports and a documented API. |
+| Encyclopedic catalog | Movies, TV shows and personalities beyond your own library. Detailed information, biographies, filmographies filterable by professional role and characters portrayed. Content availability and addition requests according to permissions. |
+| History and statistics | Actual playback and listening time, analysis by artist, album, movie, show, genre, channel or period. History preserved even after media removal. New indicators using past data, CSV/JSON exports and a documented API. Customizable interactive dashboard: combined filters, playback duration and count comparisons, time granularity, line charts, bar charts, pie charts or tables, saved individual preferences and detailed history. |
 | Progressive migration | Side-by-side installation without mandatory media duplication. Import history, favorites, playlists and resume positions from compatible sources, then synchronize incrementally without modifying the source server. Emby and Navidrome are priorities. |
 | Native players | Video, music with equalizer and audiobooks. Listen to music or radio while reading. |
 | Dedicated built-in e-reader | EPUB, PDF, CBZ and CBR; books, magazines, comics and manga. Customizable typography, light, dark and sepia modes, paginated or continuous reading, double-page spreads, zoom, bookmarks, annotations, dictionaries, in-book search and synchronized reading progress. Reading time and session statistics. |
@@ -120,7 +122,8 @@ Este repositorio está destinado a las distribuciones oficiales, notas de versi�
 
 | Funciones previstas | Nuestra ambición |
 | --- | --- |
-| Historiales y estadísticas | Tiempo efectivo de reproducción y escucha, análisis por artista, álbum, película, serie, género, canal o período. Historial conservado incluso al eliminar contenidos. Nuevos indicadores a partir de datos anteriores, exportaciones CSV/JSON y API documentada. |
+| Catálogo enciclopédico | Películas, series y personalidades más allá de tu biblioteca. Fichas detalladas, biografías, filmografías filtrables por función profesional y personajes interpretados. Disponibilidad de obras y solicitudes de incorporación según los permisos. |
+| Historiales y estadísticas | Tiempo efectivo de reproducción y escucha, análisis por artista, álbum, película, serie, género, canal o período. Historial conservado incluso al eliminar contenidos. Nuevos indicadores a partir de datos anteriores, exportaciones CSV/JSON y API documentada. Panel interactivo personalizable: criterios combinables, comparación de tiempos y cantidades de reproducciones, granularidad temporal, gráficos de líneas, barras, gráficos circulares o tablas, preferencias individuales guardadas e historial detallado. |
 | Migración progresiva | Instalación paralela sin duplicación obligatoria de archivos. Importación de historiales, favoritos, listas y posiciones de reanudación desde fuentes compatibles, seguida de sincronización incremental sin modificar el servidor de origen. Emby y Navidrome son prioritarios. |
 | Lectores nativos | Video, música con ecualizador y audiolibros. Escucha música o radio mientras lees. |
 | Lector de libros integrado | EPUB, PDF, CBZ y CBR; libros, revistas, cómics y manga. Tipografía personalizable, modos claro, oscuro y sepia, lectura paginada o continua, doble página, zoom, marcadores, anotaciones, diccionarios, búsqueda interna y sincronización del progreso. Estadísticas de tiempo y sesiones de lectura. |
